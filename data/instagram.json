@@ -276,9 +276,17 @@
     "afghanistan,school,kills,explosion"
    ],
    "blocked": true
+  },
+  "2026-11-29-week": {
+   "id": null,
+   "keys": [
+    "love,boys,mike,beach",
+    "eisenkot,netanyahu,unity,israel"
+   ],
+   "blocked": true
   }
  },
- "paused_until": "2026-11-29T11:00:00-05:00",
+ "paused_until": "2026-11-30T11:00:00-05:00",
  "reels": {
   "2026-11-17-am": "17961682119016245",
   "2026-11-18-am": "17903492400435197",
