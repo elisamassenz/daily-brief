@@ -137,7 +137,7 @@ a.hl:hover, a.hl:hover .hl-text, .angle a:hover, .ex a:hover, .mnews:hover span 
   margin: 85px 0 0; padding-bottom: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(62px, 7.4vw, 104px); line-height: 1; letter-spacing: -.01em;
 }
 
-main { padding: 0 var(--gutter) 40px; max-width: 1680px; margin: 0 auto; }
+main { padding: 0 var(--gutter) 32px; max-width: 1680px; margin: 0 auto; }
 .loading { text-align: center; padding: 80px 0; font-size: 17px; }
 .spinner { width: 26px; height: 26px; margin: 0 auto 18px; border-radius: 50%; border: 2px solid var(--rule); border-top-color: var(--accent); animation: spin .9s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
@@ -357,9 +357,10 @@ a:hover .img-wrap img { transform: scale(1.03); }
   transform: translate(-50%, calc(-100% - 10px)); display: none;
 }
 
-.footer { padding: 30px var(--gutter) 44px; font-family: var(--sans); font-size: 10.5px; color: var(--muted); line-height: 1.7; text-align: center; }
-.footer p { max-width: 760px; margin: 0 auto; }
-.studio-sig { display: inline-flex; align-items: center; gap: 6px; margin-top: 22px; font-size: 11.5px; color: var(--muted); text-decoration: none; }
+.footer { padding: 0 var(--gutter) 44px; font-family: var(--sans); font-size: 10.5px; color: var(--muted); line-height: 1.7; text-align: center; }
+.footer { display: flex; flex-direction: column; align-items: center; gap: 32px; }
+.footer p { max-width: 760px; margin: 0 auto; text-align: justify; text-align-last: center; hyphens: auto; }
+.studio-sig { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; color: var(--muted); text-decoration: none; }
 .studio-sig:hover { color: var(--ink, inherit); text-decoration: underline; text-underline-offset: 3px; }
 .studio-badge { width: 16px; height: 16px; display: block; }
 
@@ -630,7 +631,7 @@ a:hover .img-wrap img { transform: scale(1.03); }
 .about-grid > div { background: var(--card); border-radius: var(--radius); padding: 22px 24px; }
 .about-grid h4 { margin: 0 0 8px; font-size: 16px; font-weight: 600; }
 .about-grid p { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--ink-2); }
-.about-report { margin: 18px 0 0; font-size: 14.5px; color: var(--ink-2); }
+.about-report { margin: 32px 0 0; font-size: 14.5px; color: var(--ink-2); text-align: center; }
 .about-report a, .footer-links a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .footer .footer-links { margin-bottom: 10px; font-size: 12.5px; }
 @media (max-width: 620px) { .about-grid { grid-template-columns: 1fr; gap: 12px; } #about .sec-title, #about .sec-dek { max-width: none; } }

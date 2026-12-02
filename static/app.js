@@ -854,7 +854,7 @@
         <div><h4>Ranked by coverage</h4><p>Stories are grouped automatically by matching headlines across outlets, and ranked by how many newsrooms are covering them. No one picks them by hand, so now and then a grouping can be off.</p></div>
         <div><h4>Their words, their links</h4><p>Every headline appears exactly as the outlet wrote it, credited, and links to the original article. Read the full story at the source.</p></div>
       </div>
-      ${data.report_url ? `<p class="about-report">Spot a wrong grouping, a broken link or a headline that looks off? <a ${ext(data.report_url)}>Report a problem</a></p>` : ""}
+      ${data.report_url ? `<p class="about-report"><a ${ext(data.report_url)}>Send feedback</a></p>` : ""}
     </section>`;
   }
 
