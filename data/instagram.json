@@ -444,6 +444,14 @@
     "dune,china,screenings,dalai"
    ],
    "slides": 2
+  },
+  "2026-12-20-week": {
+   "id": "17971201181985047",
+   "keys": [
+    "protests,eisenkot,violent,israel",
+    "college,sports,congress,senate"
+   ],
+   "slides": 4
   }
  },
  "paused_until": "2026-12-03T11:00:00-05:00",
