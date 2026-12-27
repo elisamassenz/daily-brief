@@ -1,13 +1,5 @@
 {
  "posted": {
-  "2026-11-03-am": {
-   "id": "18112497935273624",
-   "keys": [
-    "race,election,midterm,senate",
-    "ballots,california,court,administration"
-   ],
-   "slides": 3
-  },
   "2026-11-03-pm": {
    "id": "18111136093914315",
    "keys": [
@@ -479,6 +471,14 @@
     "russia,ends,kyiv,ceasefire"
    ],
    "slides": 2
+  },
+  "2026-12-27-week": {
+   "id": "18123225886824564",
+   "keys": [
+    "hezbollah,strikes,israel,israeli",
+    "police,pro-netanyahu,protesters,clash"
+   ],
+   "slides": 4
   }
  },
  "paused_until": "2026-12-03T11:00:00-05:00",
