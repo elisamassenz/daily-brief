@@ -1,13 +1,5 @@
 {
  "posted": {
-  "2026-11-03-pm": {
-   "id": "18111136093914315",
-   "keys": [
-    "strike,russia,ukraine,aid",
-    "binance,hackers,job,interview"
-   ],
-   "slides": 3
-  },
   "2026-11-04-am": {
    "id": "18083753804546860",
    "keys": [
@@ -479,6 +471,14 @@
     "police,pro-netanyahu,protesters,clash"
    ],
    "slides": 4
+  },
+  "2026-12-28-am": {
+   "id": "17880616545692314",
+   "keys": [
+    "bangladesh,hasina,sheikh,ousted",
+    "megaspeed,charges,singapore,chip"
+   ],
+   "slides": 3
   }
  },
  "paused_until": "2026-12-03T11:00:00-05:00",
@@ -517,6 +517,7 @@
   "2026-12-23-am": "17899142232438027",
   "2026-12-24-am": "18032161526703222",
   "2026-12-25-am": "18187473673448084",
-  "2026-12-26-am": "18108114443383781"
+  "2026-12-26-am": "18108114443383781",
+  "2026-12-28-am": "18001576613995634"
  }
 }
